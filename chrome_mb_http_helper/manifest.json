@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Tool SEO - Chrome MB HTTP Redirect Collector",
+  "version": "1.4.1",
+  "description": "HTTP redirect collector: ACK/Retry, tối đa 10 tab, giải phóng RAM và giới hạn nhật ký. Không đọc cookie/mật khẩu.",
+  "permissions": [
+    "tabs",
+    "webRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tool SEO HTTP Redirect"
+  }
+}

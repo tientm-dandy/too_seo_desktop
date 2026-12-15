@@ -1,0 +1,23 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Tool SEO HTTP - Đang chạy</title><style>
+body{font:15px system-ui,Arial;max-width:920px;margin:35px auto;background:#f4f7fb;color:#1d2c45;padding:0 15px}
+section{background:white;border-radius:12px;padding:22px;margin-bottom:12px;box-shadow:0 1px 6px #ccd5e5}
+h1{font-size:23px}strong{color:#123a88}#status{font-weight:700}
+#log{white-space:pre-wrap;font:12px Consolas,monospace;max-height:380px;overflow:auto;line-height:1.65}
+button{background:#2457cf;color:white;border:0;padding:9px 15px;border-radius:8px;cursor:pointer}
+#slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:8px;margin-top:14px}
+.slot{border:1px solid #cad3e4;padding:10px;border-radius:8px;min-height:70px;background:#f7f9fd}
+.slot[data-state="Đang tải"]{border-color:#2457cf;background:#eaf1ff}
+.slot[data-state="Lỗi"]{border-color:#c05252;background:#fff1f1}
+.slot-heading{font-size:13px;font-weight:700}.slot-job{margin-top:6px;font-size:13px}
+.slot-url{font-size:11px;color:#5a6980;word-break:break-all;max-height:30px;overflow:hidden}
+#live{font-weight:600}
+</style></head><body>
+<section><h1>Tool SEO – Chrome MB HTTP v17 · RAM-safe 1.4.1</h1>
+<p id="status">Đang kết nối với Tool SEO tại máy này…</p>
+<p id="live">Chuẩn bị các tab...</p>
+<p><b>Giữ tab điều khiển mở.</b> Tool tạo trước đúng số tab đã chọn trong cùng cửa sổ Chrome MB; mỗi tab nhận URL riêng, tự giải phóng trang sau khi lưu Excel và được tạo lại sau mỗi 5 URL để giảm RAM.</p>
+<p>Không đọc popup LRT, cookie hay mật khẩu. Chỉ ghi nhận HTTP redirect từ các tab được tạo cho lượt kiểm tra này. Kết quả chỉ được tính hoàn tất sau khi Python xác nhận đã lưu Excel (ACK). Nếu mất kết nối nội bộ, hệ thống gửi lại cùng STT, không lấy URL tiếp theo. Website có thể chuyển tới /login; đây được xem là URL thực tế để đối chiếu, không tự dừng hay yêu cầu đăng nhập. MacBook Air M5 nên chạy 2–3 tab, giãn cách 2 giây. 10 tab có thể vẫn làm Chrome thiếu RAM nếu website nặng, kể cả khi đã tối ưu. Không mở nhiều dashboard cùng lúc.</p>
+<button id="stop">Dừng cấp công việc mới</button>
+<div id="slots" aria-live="polite"></div>
+</section><section><div id="log" aria-live="polite"></div></section>
+<script src="dashboard.js"></script></body></html>

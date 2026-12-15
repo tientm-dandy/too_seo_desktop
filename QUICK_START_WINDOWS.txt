@@ -1,0 +1,25 @@
+TOOL SEO WINDOWS — BẢN KHÔNG GROK (15/11/2026)
+
+1) Giải nén ZIP -> chạy BUILD_WINDOWS_APP.bat
+2) Chạy dist\ToolSEO\ToolSEO.exe
+   (hoặc release\ToolSEO_v18.4.6_Setup.exe để cài và tạo shortcut).
+3) Module "Gemini Checker" -> AI User 01 ->
+   "Mở Chrome để đăng nhập Gemini".
+4) Đăng nhập Gemini trong Chrome THƯỜNG được mở trên AI User 01.
+5) Đóng TOÀN BỘ Chrome của AI User 01, quay lại Tool SEO ->
+   "Đã đóng Chrome — Lưu phiên". Lặp lại cho User 02..10 nếu cần.
+6) Chọn input Excel: chỉ cần cột A = Prompt, dòng đầu là tiêu đề.
+   Phần keyword nhập TRỰC TIẾP tại nhóm "Keyword cần kiểm tra" trong UI,
+   bấm (+) để thêm keyword. Cột B từ các mẫu Excel cũ sẽ KHÔNG được
+   sử dụng nếu nhập keyword trong UI.
+   Tick user, chọn Gemini và tab 1..10 rồi Bắt đầu.
+7) Excel mở sheet Tong_hop mặc định: mỗi prompt một hàng. Sheet Results lưu toàn bộ chi tiết, ảnh và checkpoint.
+   Ảnh thật: URL Chrome + WebDriver viewport + taskbar (nếu hiển thị),
+   không chụp dải thông báo ChromeDriver. Ảnh lưu local.
+   Nếu cần tiếp tục, chọn file kết quả cũ ở mục "Resume Excel".
+
+Không cần extension MỚI cho Gemini. Redirect 301 vẫn cần HTTP
+Helper extension CŨ của bản v18.4. Selenium KHÔNG dùng Chrome MB.
+
+Xem README_WINDOWS_SELENIUM_MULTI_PROFILE.md và
+TEST_REPORT_WINDOWS_SELENIUM.md để đọc giới hạn và lưu ý kiểm thử.

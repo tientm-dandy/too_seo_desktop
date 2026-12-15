@@ -1,0 +1,13 @@
+ToolSEO v18.4.1 Gemini/Grok – GUI GPT 7 cot + exact keyword patch
+
+1) Giai nen ZIP tren Windows 10/11 x64.
+2) Neu chua build: chay BUILD_WINDOWS_APP.bat (can Python 3.11-3.13 64-bit,
+   internet de cai thu vien lan dau). Neu da co .venv_win tu ban truoc,
+   khong chep de cac Profile Chrome dang dang nhap.
+3) Mo Tool SEO > Gemini & Grok Checker, nhap keyword truc tiep tren UI.
+4) "MB" chi trung chu MB viet hoa dung thanh tu doc lap, khong trung mb,
+   Techcombank, combank, MBBank. Tu da dau duoc chuan hoa NFC.
+5) Bang ket qua co 7 cot nhu GPT, Sheet Tong_hop va Results van duoc giu.
+6) Neu ket qua cu da bi dem nham, CHAY MOI (khong Resume file cu).
+
+Chi tiet: CHANGELOG_GG_STRICT_MATCH_GPT_LOG.md

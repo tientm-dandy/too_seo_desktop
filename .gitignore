@@ -1,0 +1,36 @@
+# Local environments and build outputs
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+release/
+verification/
+*.exe
+*.log
+*.tmp
+*.bak
+*.zip
+*.egg-info/
+# Local configuration and run data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.har
+credentials.json
+secrets.json
+resume.json
+.faq_image_cache/
+output/
+generated_docs/
+~$*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
